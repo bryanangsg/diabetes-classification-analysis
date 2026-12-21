@@ -1,4 +1,4 @@
-# Diabetes Classification Analysis
+# Diabetes Classification
 
 An R-based statistical analysis project investigating factors associated with diabetes and comparing three classification models: **K-Nearest Neighbors (KNN), Decision Trees and Logistic Regression**.
 
